@@ -1,0 +1,29 @@
+# MCP config with secrets (if you copy examples to root)
+.mcp.json
+.mcp.secrets.json
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials
+*credentials*.json
+*.pem
+*.key
+.env
+.env.local
